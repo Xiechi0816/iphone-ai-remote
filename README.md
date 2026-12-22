@@ -16,7 +16,7 @@
 
 | 項目 | 條件 |
 |---|---|
-| iPhone | iOS 27 以上，已開啟「開發者模式」，已安裝 Tailscale |
+| iPhone | 已測試過iOS 27 以上，已開啟「開發者模式」，已安裝 Tailscale |
 | 電腦 | Windows 11（x86-64），已安裝 Tailscale 和 Apple Devices |
 | 傳輸線 | 只有第一次配對要用 |
 | 雲端 AI | 在同一個 Tailscale 網路裡，能連 MCP（Streamable HTTP）或執行 `curl` |
