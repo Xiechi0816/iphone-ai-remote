@@ -1,0 +1,14 @@
+# Private data belongs in %USERPROFILE%\.iphone-ai-remote, not here. This is a second safety net.
+config.json
+token*
+*.plist
+*.pem
+*.key
+pairings/
+runtime/
+bin/
+*.zip
+*.log
+*.lnk
+*.png
+*.mp4
